@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "7ec5fa7debe58d571320262c",
+  "owner": "tajavaq",
+  "repo": "page-a57628b3df28aad742261fbc",
+  "title": "BYTEDOG",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a57628b3df28aad742261fbc",
+      "a": "BYTEDOG",
+      "b": "2027官方最新地址导航",
+      "entity": "BYTEDOG",
+      "brand": "BYTEDOG",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "82cbea7ffa9804f9a4754c9ddd19380ff7db0dda293864b76f727c1a53b389e3",
+      "content": {
+        "primary_entity": "BYTEDOG",
+        "keyword1": "BYTEDOG",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "手机、电脑与路由器各有适配客户端，按系统选择即可开始配置订阅。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLOSING_TEXT": "选好套餐后在对应客户端导入订阅，就能连接节点开始使用。",
+          "AI_CLOSING_TITLE": "开始配置你的订阅",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月付从 ¥15 起、年付可按年结算，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，不同档位对应对节点池、专线与带宽的不同需求。选择时先确认常用设备数量和每月流量缺口，再看是否需要原生流媒体解锁或游戏专线，最后按 Android、iOS、Windows、macOS 等平台说明导入订阅，即可完成一次配置。",
+          "AI_FEATURES_INTRO": "从套餐强度、设备数量到计费方式，三个维度决定哪一档更适合你。",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，旗舰版 300GB、5 台设备，团队版 1000GB、20 台设备，可按人数与用量直接对照。",
+          "AI_FEATURE_TEXT_2": "旗舰版提供 IPLC 专线游戏加速与全节点原生流媒体解锁，团队版提供 VIP 高带宽节点与企业定制路由，需求导向更明确。",
+          "AI_FEATURE_TEXT_3": "三档都支持按月付费，按年付则分别约为 ¥150、¥350、¥850，长期使用年付更省，短期试用月付更灵活。",
+          "AI_FEATURE_TITLE_1": "按流量与设备匹配档位",
+          "AI_FEATURE_TITLE_2": "专线与流媒体按需升级",
+          "AI_FEATURE_TITLE_3": "月付年付灵活切换",
+          "AI_GUIDE_INTRO": "从确定需求到实际连接，三步完成 BYTEDOG 订阅配置。",
+          "AI_GUIDE_TITLE": "三步完成使用准备",
+          "AI_HERO_INTRO": "BYTEDOG 提供基础版、旗舰版与团队版三档订阅，覆盖个人到团队的不同用量，支持按月或按年计费，并在常用设备客户端导入订阅后连接使用。",
+          "AI_HERO_SUBTITLE": "多档订阅适配日常与团队加速",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更省",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "20 台设备团队档可选",
+          "AI_PLANS_INTRO": "对照流量、设备数与线路权益，选定最接近日常用量的那一档。",
+          "AI_PLANS_TITLE": "三档套餐横向对比",
+          "AI_STEP_TEXT_1": "先估算每月流量与同时在线的设备数量，个人轻度使用可从基础版起步。",
+          "AI_STEP_TEXT_2": "查看所选档位的节点与设备限制，确认游戏、流媒体或团队路由等权益是否满足。",
+          "AI_STEP_TEXT_3": "按所用平台的客户端文档导入订阅信息，保存配置后连接节点即可开始使用。",
+          "AI_STEP_TITLE_1": "确定用量与档位",
+          "AI_STEP_TITLE_2": "核对权益与适配要求",
+          "AI_STEP_TITLE_3": "按客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "BYTEDOG 多档加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，适合手机加电脑的轻度使用；旗舰版提升到 5 台，团队版可支持 20 台设备同时在线，按人数和终端数量选择即可。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览与视频用量较大时，建议旗舰版起步；多设备共享流量选团队版更从容。",
+          "AI_FAQ_ANSWER_3": "桌面端可按系统选择常用订阅客户端，移动端也有对应工具。不同设备的适配情况以客户端说明为准，选好客户端后导入订阅即可使用。",
+          "AI_FAQ_ANSWER_4": "订阅周期按自然月计算，也可以按年付。按年付的基础版为 ¥150/年，旗舰版为 ¥350/年，团队版为 ¥850/年，长期使用更划算。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化与 7x24 优先工单支持；团队版提供 VIP 高带宽节点、企业定制路由和专属客户经理，可按使用场景升级。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐分别支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "每月流量额度怎么选比较合适？",
+          "AI_FAQ_QUESTION_3": "哪些客户端可以搭配 BYTEDOG 使用？",
+          "AI_FAQ_QUESTION_4": "订阅周期和按年付价格是怎样的？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版相比基础版多了哪些权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--mdsscloud-en4qt752a.com",
+    "host": "xn--mdsscloud-en4qt752a.com"
+  },
+  "file_hashes": {
+    "index.html": "d43834be00413c5cffa23ee6795d5e1f5849f660b6903d069df34d025bb56adb",
+    "sitemap.xml": "b35999b963cc5d513cf63112108f8929cc680688a10b3f13cb687ce90d4a991f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0736ed447e5982849448a2c99f4255188d5930359e29c598aa0d11d2a1fe57d9",
+    "robots.txt": "bac1ed5f7a35916aed54a999fc2c430cf710cb9bd6628cf85e3dc12cde524d69",
+    "50c252964f2029592c04e39aa417ad46.txt": "39f314de282c1100742a92908f1dbc646121125bac4900f593dad3a0191a2e7f"
+  },
+  "revision": "9aae3ab94a55224737fe58b4b2da14cb1d335f4726a978804aec07783e4c010a"
+}
